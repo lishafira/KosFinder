@@ -1,8 +1,9 @@
 import PropTypes from 'prop-types'
+import "../index.css"
 
 export default function Card({ image, title, description, price, location, additionalInfo, className }) {
     return (
-        <div className={`max-w-sm rounded-xl overflow-hidden shadow-lg bg-white hover:shadow-xl transition-all duration-300 ${className}`}>
+        <div className={`w-full rounded-xl overflow-hidden shadow-xl bg-cream hover:shadow-2xl transition-all duration-300 mx-auto  ${className}`}>
             {/* Card Image */}
             {image && (
                 <div className="relative h-48 overflow-hidden">
@@ -15,7 +16,7 @@ export default function Card({ image, title, description, price, location, addit
             )}
             
             {/* Card Content */}
-            <div className="p-6">
+            <div className="p-6 bg-white">
                 {/* Title */}
                 {title && (
                     <h3 className="font-bold text-xl mb-2 text-gray-800">{title}</h3>
@@ -28,7 +29,7 @@ export default function Card({ image, title, description, price, location, addit
                 
                 {/* Price */}
                 {price && (
-                    <p className="text-cream font-bold text-lg mb-2">
+                    <p className="text-black font-bold text-lg mb-2">
                         Rp {typeof price === 'number' ? price.toLocaleString('id-ID') : price}
                     </p>
                 )}
