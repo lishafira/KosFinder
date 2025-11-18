@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+:root {
+  font-family: "DM Sans", system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #ffffff;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root {
+  --color-cream: #DDC9B4;
+  --color-brown: #432818;
+  --color-gray: #D9D9D9;
+}
+
+@keyframes glow {
+  0% {
+    opacity: 1;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.8),
+                 0 0 20px rgba(255, 255, 255, 0.8),
+                 0 0 30px rgba(255, 255, 255, 0.8);
+  }
+  50% {
+    opacity: 0.7;
+    text-shadow: none;
+  }
+  100% {
+    opacity: 1;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.8),
+                 0 0 20px rgba(255, 255, 255, 0.8),
+                 0 0 30px rgba(255, 255, 255, 0.8);
+  }
+}
+
+.glow-text {
+  animation: glow 2s ease-in-out infinite;
+}
+
+.bg-image {
+  background-image: url('../public/gambarKos.png');
+  background-size: cover;
+  background-position: center;
+}
+
+.bg-cream {
+  background-color: var(--color-cream);
+}
+
+.text-cream {
+  color: var(--color-cream);
+}
+
+.bg-kos {
+  background-image: url('../public/gambarKos.png');
+  background-size: cover;
+  background-position: center;
+}
+
+.anim-signin {
+  height: 1.75rem;
+  width: 5rem;
+  background-color: var(--color-gray);
+  display: flex;
+  justify-content: center;
+  border-radius: 1rem;
+  box-shadow: 4px 4px 0px 0px rgba(67,40,24,0.3);
+  color: var(--color-brown);
+  cursor: pointer;
+  transition: all 200ms;
+}
+
+.anim-signin:hover {
+  color: var(--color-gray);
+  background-color: var(--color-brown);
+  box-shadow: 4px 4px 0px 0px rgba(217,217,217,0.3);
+  transform: scale(1.1);
+}
+
+.anim-signup {
+  height: 1.75rem;
+  width: 5rem;
+  background-color: var(--color-brown);
+  display: flex;
+  justify-content: center;
+  border-radius: 1rem;
+  box-shadow: 4px 4px 0px 0px rgba(217,217,217,0.3);
+  color: var(--color-gray);
+  cursor: pointer;
+  transition: all 200ms;
+}
+
+.anim-signup:hover {
+  color: var(--color-brown);
+  background-color: var(--color-gray);
+  box-shadow: 4px 4px 0px 0px rgba(67,40,24,0.3);
+  transform: scale(1.1);
+}
